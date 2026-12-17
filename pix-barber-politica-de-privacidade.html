@@ -53,6 +53,7 @@ não usamos ferramentas de análise de comportamento. Você pode excluir sua con
 <table>
 <tr><th>Dado</th><th>Origem</th><th>Para que serve</th></tr>
 <tr><td>Nome, e-mail, foto e identificador da conta Google</td><td>Login com Google</td><td>Autenticar você e identificar sua conta</td></tr>
+<tr><td>Nome, e-mail e senha</td><td>Cadastro por e-mail e senha</td><td>Autenticar você. A senha é guardada de forma criptografada pelo Firebase Authentication; nós não temos acesso a ela</td></tr>
 <tr><td>Serviços e preços, profissionais (nome, telefone, comissão), configurações</td><td>Cadastrados por você</td><td>Funcionamento da agenda e do financeiro</td></tr>
 <tr><td>Clientes (nome e telefone)</td><td>Cadastrados por você, ou importados dos contatos do aparelho</td><td>Agendamento e histórico de atendimentos</td></tr>
 <tr><td>Agendamentos: cliente, serviço, profissional, horário, valor, status e forma de pagamento</td><td>Cadastrados por você</td><td>Agenda, relatórios financeiros e lembretes</td></tr>
@@ -107,7 +108,7 @@ compartilhamento, e a eliminação dos dados, além de revogar consentimentos.</
 <p>Excluir a conta <strong>não cancela automaticamente</strong> uma assinatura ativa: cancele também na Google Play (Pagamentos e assinaturas).</p>
 
 <h2>10. Segurança</h2>
-<p>Adotamos medidas técnicas e organizacionais para proteger os dados: comunicação criptografada (HTTPS/TLS), autenticação via conta Google e regras de acesso que
+<p>Adotamos medidas técnicas e organizacionais para proteger os dados: comunicação criptografada (HTTPS/TLS), autenticação por e-mail e senha ou conta Google e regras de acesso que
 permitem que cada conta leia e altere somente os próprios dados. Nenhum sistema é totalmente imune a riscos; em caso de incidente relevante,
 comunicaremos você e a autoridade competente conforme a LGPD.</p>
 
